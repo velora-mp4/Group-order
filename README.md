@@ -1,22 +1,33 @@
-# school-trip-booking
-School Trip Booking System – RP05 Final Project
 # Group Order Rules
 
+RP05 Final Project – Scenario B
+
 ## About
-Scenario B rules for a group order: 2 to 6 people, minimum 100 SAR total.
+
+Scenario B rules for a group order: 2 to 6 people, minimum 100 SAR total, with delivery cost shared equally.
 
 ## How to use it
-Open `rules.py` to check `can_create(people, total_sar)` and `order_status(total_sar)`.
 
-Open `test_rules.py` to see the 4 boundary test cases (TC1–TC4).
+1. Open `rules.py` to check `can_create(people, total_sar)` and `order_status(total_sar)`.
+
+2. Open `test_rules.py` to see the 4 boundary test cases (TC1–TC4).
+
+3. Run the tests to verify that orders at or above 100 SAR are `"ready"` and orders below 100 SAR are `"on_hold"`.
 
 ## How to add a change
-Create your own branch, make your edits, commit with a clear message, and open a pull request to `main`.
 
-Ask a teammate to review, approve, and merge it (no self-merging).
+1. Create your own branch from `main` and make your edits there.
+
+2. Commit your changes with a clear message and open a pull request to `main`.
+
+3. Ask a teammate to review, approve, and merge it (never merge your own pull request).
 
 ## Team
-- Product Owner: Hala
-- Software Developer: farah
-- QA Engineer: Sarah
-- [4th Teammate Role]: ghazel
+
+Product Owner: Hala
+
+Software Developer: Farah
+
+QA Tester: Ghazal
+
+QA Engineer: Sarah
