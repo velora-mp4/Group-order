@@ -9,6 +9,6 @@ def can_create(people: int, total_sar: float) -> bool:
 
 def order_status(total_sar: float) -> str:
     # Intentional bug for QA/Dev workflow: should be >= MIN_TOTAL_SAR
-    if total_sar > MIN_TOTAL_SAR:
+    if total_sar >= MIN_TOTAL_SAR:
         return "ready"
     return "on_hold"
